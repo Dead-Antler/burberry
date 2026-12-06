@@ -68,7 +68,7 @@ jobs:
         uses: astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d # v10.0.1
       - name: Run zizmor
         # renovate: datasource=pypi depName=zizmor
-        run: uvx zizmor@1.29.0 --format sarif . > zizmor.sarif
+        run: uvx zizmor@1.33.1 --format sarif . > zizmor.sarif
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - name: Upload SARIF
